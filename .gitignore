@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated proxy files
+proxies_*.json
+proxies_*.csv
+
+# Deployment scripts (local only)
+deploy.py
+remote_cmd.py
+upload_and_restart.py
+restart_service.py
